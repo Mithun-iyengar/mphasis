@@ -1,0 +1,15 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.card {
+  backdrop-filter: blur(2px);
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+}
+
+.table thead th {
+  white-space: nowrap;
+}
